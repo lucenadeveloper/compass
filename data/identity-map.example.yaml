@@ -1,0 +1,9 @@
+# Optional mapping from GitHub login -> corporate email.
+# Used to correlate Copilot seats (which only expose login) with Claude/OpenAI users (which expose email).
+# Without this file, devs without a public GitHub email show up as "unresolved" on /developers.
+#
+# Format: githubLogin: corp@email.com
+#
+# Example:
+# octocat: alice@empresa.com
+# someDev: bob@empresa.com
